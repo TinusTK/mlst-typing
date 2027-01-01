@@ -1,4 +1,4 @@
-<tool id="mlst_typing" name="MLST typing" version="@TOOL_VERSION@+galaxy1" profile="22.05">
+<tool id="mlst_typing" name="MLST typing" version="@TOOL_VERSION@+galaxy2" profile="22.05">
     <description>sequence type from assemblies against PubMLST and EnteroBase schemes</description>
     <macros>
         <token name="@TOOL_VERSION@">0.5.0</token>

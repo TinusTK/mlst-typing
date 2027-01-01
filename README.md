@@ -287,6 +287,7 @@ In Galaxy, edit the "Schemes to ignore" box.
 
 | Version | Schemes | Data |
 |---|---|---|
+| `PubMLST_2027-01` | 167 | PubMLST + BIGSdb-Pasteur, submitted up to 31 Dec 2024 |
 | `PubMLST_2026-11` | 162 | PubMLST + BIGSdb-Pasteur, submitted up to 31 Dec 2024 |
 | `EnteroBase_2026-11-11` | 5 | EnteroBase public scheme downloads, current on that day |
 
